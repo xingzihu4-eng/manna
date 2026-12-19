@@ -1,0 +1,12 @@
+/index.html
+  Cache-Control: no-cache, must-revalidate
+/personal.html
+  Cache-Control: no-cache, must-revalidate
+/personal-sw.js
+  Cache-Control: no-cache, must-revalidate
+/personal.manifest.json
+  Cache-Control: no-cache, must-revalidate
+/data/bible/*
+  Cache-Control: public, max-age=31536000, immutable
+/data/books/items/*
+  Cache-Control: public, max-age=604800

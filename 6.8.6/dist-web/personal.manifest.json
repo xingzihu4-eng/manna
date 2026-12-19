@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Manna · 个人圣经阅读与读经计划",
+  "short_name": "Manna",
+  "description": "内置完整《和合本》圣经离线阅读器、经典与自定义读经计划、66卷进度统计与灵修笔记",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7EC",
+  "theme_color": "#FBF7EC",
+  "icons": [
+    {
+      "src": "./personal/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./personal/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./personal/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

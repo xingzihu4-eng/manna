@@ -1,0 +1,23 @@
+# 签名密钥与凭据（绝不入库）
+*.jks
+*.keystore
+*.p12
+*.p8
+.env
+.env.*
+!.env.example
+
+# 构建产物与工具链
+*.apk
+*.idsig
+*.aab
+_apk_personal_build/
+_toolchain/
+
+# 依赖、编辑器与系统文件
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
